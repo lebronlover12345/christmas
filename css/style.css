@@ -1,0 +1,53 @@
+/***********************
+   Universal styles
+**********************/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Playwrite Australia SA Guides;
+
+}
+
+/***********************
+   Header styles
+**********************/
+
+#header{
+    height:100vh;
+    background-image: url(../images/background.webp);
+    background-position: center;
+    background-size: cover;
+}
+
+.header-text{
+    text-align: center;
+}
+
+h1{
+    padding-top: 70px;
+    font-size: 100px;
+    color: #00b30f;
+}
+
+.container{
+    text-align: center;
+    margin-top: 300px;
+}
+
+.letter-text{
+    display:inline-block;
+    font-size: 30px;
+    width: 600pxpx;
+    text-align: left;
+    color: rgb(49, 48, 48);
+}
+
+h2{
+    color: #00b30f;
+}
+.list-text{
+    display: inline-block;
+    text-align: left;
+    margin-left: 100px;
+    font-size: 30px;
+}
